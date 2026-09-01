@@ -155,10 +155,7 @@ argon2$argon2id$v=19$m=65536,t=3,p=4$<salt>$<hash>
 
 Demonstração do registro do usuário no banco de dados contendo o hash e salt gerados pelo algoritmo configurado.
 
-> **[ESPAÇO RESERVADO]**
-> Print do terminal ou gerenciador de banco de dados exibindo a tabela `auth_user` com a coluna `password` no formato:
->
-> `argon2$argon2id$v=19$m=65536,t=3,p=4...`
+<img width="908" height="214" alt="database_pasword" src="https://github.com/user-attachments/assets/b5b79710-bf60-48f6-94d8-13c6f4e5bde3" />
 
 ### Evidência 2: Tela de Cadastro de Usuário no Front-end
 
