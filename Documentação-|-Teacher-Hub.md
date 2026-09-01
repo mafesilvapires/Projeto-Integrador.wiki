@@ -161,8 +161,10 @@ Demonstração do registro do usuário no banco de dados contendo o hash e salt 
 
 Demonstração da interface de cadastro de credenciais com validações em funcionamento.
 
-> **[ESPAÇO RESERVADO]**
-> Print da tela `cadastro.html` preenchida e da mensagem de confirmação de cadastro.
+<img width="1366" height="662" alt="01_cadastro_preenchido" src="https://github.com/user-attachments/assets/42eab276-b65c-4247-a5af-d709959300c3" />
+
+<img width="1360" height="672" alt="02_cadastro_feito_qr_code" src="https://github.com/user-attachments/assets/1098bf12-2cac-43de-9314-a935f49b1995" />
+
 
 ### Evidência 3: Configuração e Leitura de QR Code para 2FA
 
@@ -170,8 +172,7 @@ Demonstração da interface de cadastro de credenciais com validações em funci
 
 Demonstração da geração do QR Code para leitura no aplicativo autenticador.
 
-> **[ESPAÇO RESERVADO]**
-> Print da tela `qrcode.html` exibindo a imagem do QR Code gerada dinamicamente para o Microsoft Authenticator.
+<img width="1360" height="672" alt="02_cadastro_feito_qr_code" src="https://github.com/user-attachments/assets/618c311f-fa6e-4cb1-a437-bd2d1920a4dc" />
 
 ### Evidência 4: Desafio e Validação de 2FA no Login
 
@@ -179,8 +180,7 @@ Demonstração da geração do QR Code para leitura no aplicativo autenticador.
 
 Demonstração do formulário de inserção dos 6 dígitos e validação de acesso.
 
-> **[ESPAÇO RESERVADO]**
-> Print da tela de inserção do código TOTP com os 6 campos preenchidos e posterior redirecionamento.
+<img width="1357" height="654" alt="03_verifica_mfa" src="https://github.com/user-attachments/assets/2228970a-76e3-4c50-98a2-59092246fd16" />
 
 ### Evidência 5: Área Autenticada e Encerramento de Sessão via Logout
 
@@ -188,8 +188,7 @@ Demonstração do formulário de inserção dos 6 dígitos e validação de aces
 
 Demonstração da tela principal logada e funcionamento do botão de encerramento da sessão.
 
-> **[ESPAÇO RESERVADO]**
-> Print da tela `home.html` exibindo o usuário autenticado e o botão de logout na barra lateral.
+<img width="1366" height="668" alt="04_area_autenticada" src="https://github.com/user-attachments/assets/c093761b-1f91-41b7-8b8a-fefbabdb16bf" />
 
 ### Evidência 6: Bloqueio por Tentativas Excessivas / Força Bruta
 
@@ -197,5 +196,7 @@ Demonstração da tela principal logada e funcionamento do botão de encerrament
 
 Demonstração do comportamento da aplicação e bloqueio após repetidas tentativas inválidas.
 
-> **[ESPAÇO RESERVADO]**
-> Print da tela de login exibindo o aviso de bloqueio temporário disparado pelo `django-axes`.
+<img width="1366" height="661" alt="05_axes_interface_lockout" src="https://github.com/user-attachments/assets/141a3b90-4364-4db1-9e46-4106d65932f2" />
+
+<img width="1348" height="412" alt="06_shell_lockout" src="https://github.com/user-attachments/assets/af65a649-91bd-4e9c-8c0f-27f742e6ea8b" />
+
