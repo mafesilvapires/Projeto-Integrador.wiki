@@ -3,26 +3,6 @@
 <!--StartFragment--><html><head></head><body><h1>Teacher Hub — Documentação Técnico-Científica</h1>
 <p><strong>Módulo de Autenticação, Criptografia, Conformidade com a LGPD e Auditoria</strong></p>
 
-  |  
--- | --
-Projeto | Teacher Hub (Projeto Integrador) — Release 1.5
-Equipe | Igor Thebas Souza Santos; Maria Fernanda da Silva Pires; Uriel Erick Menezes de Oliveira
-Disciplina / Professor | Projeto Integrador / Trabalho de Graduação em Engenharia de Software — Fabiano Bezerra Menegidio
-Instituição | UMC - Universidade de Mogi das Cruzes
-Repositório | https://github.com/mafesilvapires/Projeto-Integrador
-Aplicação publicada | teacherhub-ttff.onrender.com
-
-
-<h2>Apêndice B — Comandos úteis</h2>
-<pre><code class="language-bash">pip install -r requirements.txt
-python manage.py migrate
-python manage.py verify_logs
-</code></pre></body></html><!--EndFragment-->
-</body>
-</html># Teacher Hub — Documentação Técnico-Científica
-
-**Módulo de Autenticação, Criptografia, Conformidade com a LGPD e Auditoria**
-
 | | |
 |---|---|
 | **Projeto** | Teacher Hub (Projeto Integrador) — Release 1.5 |
@@ -32,7 +12,12 @@ python manage.py verify_logs
 | **Repositório** | https://github.com/mafesilvapires/Projeto-Integrador |
 | **Aplicação publicada** | teacherhub-ttff.onrender.com |
 
-**Legenda:** ✅ implementado · ⚠️ parcial (ver observação) · ❌ não implementado
+<h2>Apêndice B — Comandos úteis</h2>
+<pre><code class="language-bash">pip install -r requirements.txt
+python manage.py migrate
+python manage.py verify_logs
+</code></pre></body></html><!--EndFragment-->
+</body>
 
 ---
 
@@ -118,7 +103,9 @@ O Django gera um salt aleatório por senha e grava tudo no campo `password` no f
 
 **Justificativa:** PBKDF2 é padronizado (RFC 8018, NIST SP 800-132) e 600.000 iterações é o mínimo recomendado pelo OWASP Password Storage Cheat Sheet para PBKDF2-HMAC-SHA256, equilibrando resistência a ataques offline e tempo de resposta do login.
 
-![[Figura 2 — Senhas em PBKDF2 com salts diferentes](https://claude.ai/chat/imagens/fig02-hash-banco.png)](imagens/fig02-hash-banco.png)
+Figura 2 — Senhas em PBKDF2 com salts diferentes
+
+[IMAGEM AQUI]
 
 ### 4.2 Cadastro
 
@@ -138,8 +125,6 @@ O cadastro coleta nome completo, e-mail, senha e aceite dos termos (mais o aceit
 4. Código correto: `auth_login` cria a sessão autenticada, registra `MFA_APROVADO` e redireciona para `/auth/plataforma`.
 5. Código incorreto: registra `MFA_FALHA` e retorna à tela do código.
 6. Logout: registra `LOGOUT` e executa `auth_logout`.
-
-![[Figura 3 — Fluxograma da autenticação (senha + TOTP)](https://claude.ai/chat/imagens/fig03-fluxo-login-2fa.jpg)](imagens/fig03-fluxo-login-2fa.jpg)
 
 ### 4.5 Sessões e força bruta
 
@@ -166,7 +151,7 @@ Após 5 falhas de senha, o django-axes bloqueia novas tentativas por 1 hora (usu
 | 1.11 | Proteção contra força bruta | ⚠️ Só na etapa de senha |
 | 1.12 | Justificativas técnicas | ✅ |
 
-![[Figura 5 — Cadastro e QR Code](https://claude.ai/chat/imagens/fig05-tela-cadastro-qrcode.png)](imagens/fig05-tela-cadastro-qrcode.png)
+Figura 5 — Cadastro e QR Code](https://claude.ai/chat/imagens/fig05-tela-cadastro-qrcode.png)](imagens/fig05-tela-cadastro-qrcode.png)
 
 ![[Figura 6 — Verificação 2FA (sucesso e falha)](https://claude.ai/chat/imagens/fig06-tela-2fa.png)](imagens/fig06-tela-2fa.png)
 
