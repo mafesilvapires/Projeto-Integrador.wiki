@@ -12,18 +12,14 @@
 | **Repositório** | https://github.com/mafesilvapires/Projeto-Integrador |
 | **Aplicação publicada** | teacherhub-ttff.onrender.com |
 
-<h2>Apêndice B — Comandos úteis</h2>
-<pre><code class="language-bash">pip install -r requirements.txt
-python manage.py migrate
-python manage.py verify_logs
-</code></pre></body></html><!--EndFragment-->
-</body>
-
 ---
 
 ## 0. Resumo Científico
 
-O Teacher Hub é uma plataforma web voltada à rotina de professores, desenvolvida como Projeto Integrador. Este trabalho documenta o módulo de segurança e privacidade da release 1.5, cujo objetivo é proteger o acesso dos usuários e os dados pessoais tratados, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). A aplicação foi implementada em Python com o framework Django e banco de dados MySQL, e a documentação foi elaborada a partir da análise direta do código-fonte, relacionando cada mecanismo aos requisitos de segurança estabelecidos. As senhas são armazenadas com PBKDF2-HMAC-SHA256, 600.000 iterações e salt individual. A autenticação ocorre em duas etapas: credenciais seguidas de senha de uso único baseada em tempo (TOTP, RFC 6238), cujo segredo é cifrado em repouso com Fernet (AES-128-CBC com HMAC-SHA256). O sistema limita tentativas de login com a biblioteca django-axes (cinco falhas), expira sessões em 900 segundos e implementa recuperação de senha com token de uso único e validade de 3.600 segundos. Em produção, o tráfego é redirecionado para HTTPS, com HSTS e cookies seguros. Eventos de autenticação são registrados em arquivo e em tabela de auditoria com encadeamento de hashes HMAC-SHA256, verificável por comando dedicado. Quanto à LGPD, a plataforma registra o consentimento com data, permite sua revogação, a consulta, a exportação em CSV e a exclusão da conta pelo titular. Os testes realizados confirmaram o funcionamento dos mecanismos e evidenciaram limitações remanescentes, tratadas como riscos residuais.
+O Teacher Hub é uma plataforma web voltada à rotina de professores, desenvolvida como Projeto Integrador. Este trabalho documenta o módulo de segurança e privacidade da release 1.5, cujo objetivo é proteger o acesso dos usuários e os dados pessoais tratados, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). 
+A aplicação foi implementada em Python com o framework Django e banco de dados MySQL, e a documentação foi elaborada a partir da análise direta do código-fonte, relacionando cada mecanismo aos requisitos de segurança estabelecidos. 
+As senhas são armazenadas com PBKDF2-HMAC-SHA256, 600.000 iterações e salt individual. A autenticação ocorre em duas etapas: credenciais seguidas de senha de uso único baseada em tempo (TOTP, RFC 6238), cujo segredo é cifrado em repouso com Fernet (AES-128-CBC com HMAC-SHA256). O sistema limita tentativas de login com a biblioteca django-axes (cinco falhas), expira sessões em 900 segundos e implementa recuperação de senha com token de uso único e validade de 3.600 segundos. Em produção, o tráfego é redirecionado para HTTPS, com HSTS e cookies seguros. Eventos de autenticação são registrados em arquivo e em tabela de auditoria com encadeamento de hashes HMAC-SHA256, verificável por comando dedicado. 
+Quanto à LGPD, a plataforma registra o consentimento com data, permite sua revogação, a consulta, a exportação em CSV e a exclusão da conta pelo titular. Os testes realizados confirmaram o funcionamento dos mecanismos e evidenciaram limitações remanescentes, tratadas como riscos residuais.
 
 **Palavras-chave:** autenticação em dois fatores; PBKDF2; criptografia em repouso; LGPD; auditoria de logs.
 
@@ -151,13 +147,21 @@ Após 5 falhas de senha, o django-axes bloqueia novas tentativas por 1 hora (usu
 | 1.11 | Proteção contra força bruta | ⚠️ Só na etapa de senha |
 | 1.12 | Justificativas técnicas | ✅ |
 
-Figura 5 — Cadastro e QR Code](https://claude.ai/chat/imagens/fig05-tela-cadastro-qrcode.png)](imagens/fig05-tela-cadastro-qrcode.png)
+Figura 5 — Cadastro e QR Code
 
-![[Figura 6 — Verificação 2FA (sucesso e falha)](https://claude.ai/chat/imagens/fig06-tela-2fa.png)](imagens/fig06-tela-2fa.png)
+[IMAGEM AQUI]
 
-![[Figura 7 — Bloqueio por força bruta (django-axes)](https://claude.ai/chat/imagens/fig07-bloqueio-axes.png)](imagens/fig07-bloqueio-axes.png)
+Figura 6 — Verificação 2FA (sucesso e falha)
 
-![[Figura 8 — Sessão expirada e logout](https://claude.ai/chat/imagens/fig08-sessao-logout.png)](imagens/fig08-sessao-logout.png)
+[IMAGEM AQUI]
+
+Figura 7 — Bloqueio por força bruta (django-axes)
+
+[IMAGEM AQUI]
+
+Figura 8 — Sessão expirada e logout
+
+[IMAGEM AQUI]
 
 ---
 
@@ -177,11 +181,17 @@ Figura 5 — Cadastro e QR Code](https://claude.ai/chat/imagens/fig05-tela-cadas
 | 2.6 | Log da solicitação | ✅ |
 | 2.7 | Log de sucesso/falha | ⚠️ Acesso com link inválido não gera log |
 
-![[Figura 10 — E-mail de recuperação](https://claude.ai/chat/imagens/fig10-email-recuperacao.png)](imagens/fig10-email-recuperacao.png)
+Figura 10 — E-mail de recuperação
 
-![[Figura 11 — Link inválido ou expirado](https://claude.ai/chat/imagens/fig11-token-expirado.png)](imagens/fig11-token-expirado.png)
+[IMAGEM AQUI]
 
-![[Figura 12 — Logs da recuperação](https://claude.ai/chat/imagens/fig12-logs-recuperacao.png)](imagens/fig12-logs-recuperacao.png)
+Figura 11 — Link inválido ou expirado
+
+[IMAGEM AQUI]
+
+Figura 12 — Logs da recuperação
+
+[IMAGEM AQUI]
 
 ---
 
@@ -231,11 +241,17 @@ Em produção, o TLS é terminado pelo provedor de hospedagem, e a aplicação r
 | 3.6 | Chaves protegidas | ⚠️ Em variáveis de ambiente, sem rotação |
 | 3.7 – 3.8 | Estratégia e justificativa documentadas | ✅ |
 
-![[Figura 13 — HTTPS ativo e redirecionamento](https://claude.ai/chat/imagens/fig13-https.png)](imagens/fig13-https.png)
+Figura 13 — HTTPS ativo e redirecionamento
 
-![[Figura 14 — Captura de tráfego cifrado](https://claude.ai/chat/imagens/fig14-captura-trafego.png)](imagens/fig14-captura-trafego.png)
+[IMAGEM AQUI]
 
-![[Figura 15 — Segredo TOTP cifrado no banco](https://claude.ai/chat/imagens/fig15-secret-cifrado.png)](imagens/fig15-secret-cifrado.png)
+Figura 14 — Captura de tráfego cifrado
+
+[IMAGEM AQUI]
+
+Figura 15 — Segredo TOTP cifrado no banco
+
+[IMAGEM AQUI]
 
 ---
 
@@ -276,13 +292,21 @@ Em produção, o TLS é terminado pelo provedor de hospedagem, e a aplicação r
 
 **Fluxo de atendimento:** o titular autenticado acessa *Privacidade e Dados* (`/compliance/`), com três opções: *Meus Dados e Consentimentos*, *Portabilidade* e *Encerramento de Conta*. Solicitações fora da plataforma são atendidas por e-mail, conforme os Termos de Uso.
 
-![[Figura 17 — Consentimento no cadastro](https://claude.ai/chat/imagens/fig17-consentimento-cadastro.png)](imagens/fig17-consentimento-cadastro.png)
+Figura 17 — Consentimento no cadastro
 
-![[Figura 18 — Central de privacidade e Meus Dados](https://claude.ai/chat/imagens/fig18-central-privacidade.png)](imagens/fig18-central-privacidade.png)
+[IMAGEM AQUI]
 
-![[Figura 19 — CSV exportado](https://claude.ai/chat/imagens/fig19-export-csv.png)](imagens/fig19-export-csv.png)
+Figura 18 — Central de privacidade e Meus Dados
 
-![[Figura 20 — Exclusão de conta](https://claude.ai/chat/imagens/fig20-exclusao-conta.png)](imagens/fig20-exclusao-conta.png)
+[IMAGEM AQUI]
+
+Figura 19 — CSV exportado
+
+[IMAGEM AQUI]
+
+Figura 20 — Exclusão de conta
+
+[IMAGEM AQUI]
 
 ### 7.4 Requisitos 4.1 a 4.11
 
@@ -328,13 +352,19 @@ Cada registro de `IntegridadeLog` guarda `timestamp`, `event`, `data`, `previous
 
 O comando `python manage.py verify_logs` percorre a cadeia, confere o encadeamento e recalcula cada HMAC. Ele **detecta** alteração e remoção de registros intermediários, mas não impede a escrita nem detecta a remoção dos últimos registros.
 
-![[Figura 23 — verify_logs com a cadeia íntegra](https://claude.ai/chat/imagens/fig23-verify-ok.png)](imagens/fig23-verify-ok.png)
+Figura 23 — verify_logs com a cadeia íntegra
 
-![[Figura 24 — verify_logs detecta adulteração](https://claude.ai/chat/imagens/fig24-verify-erro.png)](imagens/fig24-verify-erro.png)
+[IMAGEM AQUI]
+
+Figura 24 — verify_logs detecta adulteração
+
+[IMAGEM AQUI]
 
 ### 8.4 Exemplo de análise de logs
 
-![[Figura 22 — Trecho do acesso.log](https://claude.ai/chat/imagens/fig22-trecho-log.png)](imagens/fig22-trecho-log.png)
+Figura 22 — Trecho do acesso.log
+
+[IMAGEM AQUI]
 
 | Pergunta | Resposta |
 |---|---|
@@ -426,11 +456,17 @@ Testes manuais/funcionais executados em ambiente local (desenvolvimento) e na ap
 
 Os mecanismos centrais (hash de senha, 2FA, sessão, recuperação de senha, HTTPS, criptografia do segredo TOTP e cadeia de logs) comportaram-se como esperado. As divergências encontradas coincidem com as limitações da Seção 12: ausência de bloqueio para e-mails inexistentes (T-08) e falha na página de confirmação de exclusão (T-20).
 
-![[Figura 26 — T-05](https://claude.ai/chat/imagens/fig26-t05-2fa-sem-login.png)](imagens/fig26-t05-2fa-sem-login.png)
+Figura 26 — T-05
 
-![[Figura 27 — T-06](https://claude.ai/chat/imagens/fig27-t06-area-protegida.png)](imagens/fig27-t06-area-protegida.png)
+[IMAGEM AQUI]
 
-![[Figura 28 — T-08](https://claude.ai/chat/imagens/fig28-t08-email-inexistente.png)](imagens/fig28-t08-email-inexistente.png)
+Figura 27 — T-06
+
+[IMAGEM AQUI]
+
+Figura 28 — T-08
+
+[IMAGEM AQUI]
 
 ---
 
