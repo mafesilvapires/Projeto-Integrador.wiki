@@ -166,9 +166,10 @@ Figura 7 — Bloqueio por força bruta (django-axes)
 
 <img width="700" height="250" alt="figura7" src="https://github.com/user-attachments/assets/b9c3550e-a4bc-4fab-8aa2-e1e1d0db60a1" />
 
-Figura 8 — Sessão expirada e logout
+Figura 8 — Logout
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="figura8" src="https://github.com/user-attachments/assets/ffc4fbfb-eae0-4e63-9ae1-cf1348dd5f89" />
+
 
 ---
 
