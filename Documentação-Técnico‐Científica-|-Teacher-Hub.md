@@ -252,7 +252,8 @@ Em produção, o TLS é terminado pelo provedor de hospedagem, e a aplicação r
 
 Figura 13 — HTTPS ativo e redirecionamento
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="figura12_yes" src="https://github.com/user-attachments/assets/f1cf70a0-8023-4106-80ae-0eecd500dc0f" />
+
 
 Figura 14 — Captura de tráfego cifrado
 
