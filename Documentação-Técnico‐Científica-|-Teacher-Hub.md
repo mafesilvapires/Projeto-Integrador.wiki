@@ -196,7 +196,7 @@ Figura 10 — E-mail de recuperação
 
 Figura 11 — Link inválido ou expirado
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="figura11" src="https://github.com/user-attachments/assets/9d756613-d833-496d-99ae-02bdf50d10ab" />
 
 Figura 12 — Logs da recuperação
 
