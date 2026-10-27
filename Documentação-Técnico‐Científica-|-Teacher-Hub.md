@@ -157,7 +157,10 @@ Figura 5 — Cadastro e QR Code
 
 Figura 6 — Verificação 2FA (sucesso e falha)
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="figure6_r" src="https://github.com/user-attachments/assets/c34b8100-259d-4484-8110-53496a2b49bd" />
+
+<img width="700" height="250" alt="figura6" src="https://github.com/user-attachments/assets/88e7d20a-f9f5-418a-b8f9-8c3892ec9081" />
+
 
 Figura 7 — Bloqueio por força bruta (django-axes)
 
