@@ -101,7 +101,7 @@ O Django gera um salt aleatório por senha e grava tudo no campo `password` no f
 
 Figura 2 — Senhas em PBKDF2 com salts diferentes
 
-<img width="500" height="250" alt="figura2" src="https://github.com/user-attachments/assets/f2369e84-e6c7-4df8-a3c9-cc718c396204" />
+<img width="700" height="250" alt="figura2" src="https://github.com/user-attachments/assets/f2369e84-e6c7-4df8-a3c9-cc718c396204" />
 
 
 ### 4.2 Cadastro
