@@ -150,9 +150,9 @@ Após 5 falhas de senha, o django-axes bloqueia novas tentativas por 1 hora (usu
 
 Figura 5 — Cadastro e QR Code
 
-<img width="1270" height="616" alt="figura3" src="https://github.com/user-attachments/assets/e8847321-ba2c-435d-9513-75e5b2f11b78" />
+<img width="700" height="250" alt="figura3" src="https://github.com/user-attachments/assets/e8847321-ba2c-435d-9513-75e5b2f11b78" />
 
-<img width="1268" height="575" alt="figura3_1" src="https://github.com/user-attachments/assets/9a204585-f708-411e-9382-0c49244bc03f" />
+<img width="700" height="250" alt="figura3_1" src="https://github.com/user-attachments/assets/9a204585-f708-411e-9382-0c49244bc03f" />
 
 
 Figura 6 — Verificação 2FA (sucesso e falha)
