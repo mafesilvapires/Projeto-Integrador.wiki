@@ -191,7 +191,7 @@ Figura 8 — Logout
 
 Figura 10 — E-mail de recuperação
 
-<img width="250" height="125" alt="figura9email" src="https://github.com/user-attachments/assets/73957ff5-b97c-4c09-9ada-84cf3891e70a" />
+<img width="250" height="500" alt="figura9email" src="https://github.com/user-attachments/assets/73957ff5-b97c-4c09-9ada-84cf3891e70a" />
 
 
 Figura 11 — Link inválido ou expirado
