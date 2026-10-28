@@ -365,7 +365,8 @@ O comando `python manage.py verify_logs` percorre a cadeia, confere o encadeamen
 
 Figura 23 — verify_logs com a cadeia íntegra
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="figura23" src="https://github.com/user-attachments/assets/a2244ab4-ddd3-4700-822c-4af9278916de" />
+
 
 Figura 24 — verify_logs detecta adulteração
 
