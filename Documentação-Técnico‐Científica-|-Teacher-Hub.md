@@ -304,15 +304,16 @@ Figura 15 — Segredo TOTP cifrado no banco
 
 Figura 17 — Consentimento no cadastro
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="consent" src="https://github.com/user-attachments/assets/ba892c83-76b5-40b9-b599-21a956a64817" />
+
 
 Figura 18 — Central de privacidade e Meus Dados
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="figura18" src="https://github.com/user-attachments/assets/c5e29164-7e57-43c8-acf0-750632a308e2" />
 
 Figura 19 — CSV exportado
 
-[IMAGEM AQUI]
+<img width="700" height="250" alt="meus_dados" src="https://github.com/user-attachments/assets/25fac416-7831-4439-a4d7-8fa4c76f26d4" />
 
 Figura 20 — Exclusão de conta
 
