@@ -376,7 +376,8 @@ Figura 24 — verify_logs detecta adulteração
 
 Figura 22 — Trecho do acesso.log
 
-[IMAGEM AQUI]
+<img width="700" height="100" alt="figura25" src="https://github.com/user-attachments/assets/bb6ef751-f232-45d8-9b5b-e3793cdd233f" />
+
 
 | Pergunta | Resposta |
 |---|---|
