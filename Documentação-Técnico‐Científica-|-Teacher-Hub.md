@@ -365,12 +365,12 @@ O comando `python manage.py verify_logs` percorre a cadeia, confere o encadeamen
 
 Figura 23 — verify_logs com a cadeia íntegra
 
-<img width="700" height="250" alt="figura23" src="https://github.com/user-attachments/assets/a2244ab4-ddd3-4700-822c-4af9278916de" />
+<img width="700" height="100" alt="figura23" src="https://github.com/user-attachments/assets/a2244ab4-ddd3-4700-822c-4af9278916de" />
 
 
 Figura 24 — verify_logs detecta adulteração
 
-[IMAGEM AQUI]
+<img width="700" height="100" alt="figura24" src="https://github.com/user-attachments/assets/4a9b31ae-ec5b-4e22-994d-00dbabd4fd4d" />
 
 ### 8.4 Exemplo de análise de logs
 
